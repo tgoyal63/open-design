@@ -1,0 +1,19 @@
+{
+  "candidateId": "462adfa1-df68-432e-a4af-f6eb59a95406",
+  "projectId": "brand-abhi-202e5d",
+  "runId": "6f7da424-244a-43b7-bc09-0339b6a95cd5",
+  "conversationId": "72c55e86-901f-4792-aa94-f287fe7c217c",
+  "provenance": {
+    "summary": "Detected from SKILL.md after a successful run.",
+    "detectedAt": 1782923318025
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 2241,
+      "copied": true
+    }
+  ]
+}

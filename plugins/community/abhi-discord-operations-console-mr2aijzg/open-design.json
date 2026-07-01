@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "abhi-discord-operations-console-mr2aijzg",
+  "title": "Abhi Discord Operations Console",
+  "version": "0.1.0",
+  "description": "--- name: abhi-discord-operations-console description: Use the Abhi Discord Operations Console design system for Discord staff dashboards, command-center interfaces, and operations marketing artifacts. user-invocable: tr",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
